@@ -1,6 +1,6 @@
 cask "simlease" do
-  version "1.1.1"
-  sha256 "ad5aa75b791f496c6495219c389afaf70f073ad330d286a33d0ad685bab94b8a"
+  version "1.2.0"
+  sha256 "ce75559cae2090f0b262bcfdc2f3adcca4bc59b245eea0dd345cc90ae10a7298"
 
   url "https://github.com/motystudio/SimLease/releases/download/v#{version}/SimBar-#{version}.zip"
   name "SimLease"
